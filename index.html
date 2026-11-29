@@ -71,6 +71,82 @@
     <a href="#projects" class="scroll">
       <div class="scroll__icon click"></div>
     </a>
+    <div class="modal">
+      <div class="modal__half modal__about">
+        <h3 class="modal__title modal__title--about.">Here's a bit about me.</h3>
+        <h4 class="modal__sub-title modal__sub-title--about ">Frontend Software Engineer</h4>
+        <p class="modal__para">
+          I'm a 53 year-old African American<b class="blue"><span> frontend software engineer></span></b> with a strong passion for developing websites, with<b  <span class="blue"> great user experience.</span></b> I currently work on extremely difficult problems, and I learn from a team of some of the <b><span class="blue">
+            most talented</span></b> and experienced <b><span class="blue"> software engineers </span></b>everyday.
+        </p>
+        <div class= "modal__languages">
+          <figure class="modal__language">
+            <img class="modal__language--img" src="assets/html-svgrepo-com.svg" alt="">
+            <span class="language__name">HTML</span>
+          </figure>
+          <figure class="modal__language">
+            <img class="modal__language--img" src="./assets/js-svgrepo-com.svg" alt="">
+            <span class="language__name">JS</span>
+          </figure>
+          <figure class="modal__language">
+            <img class="modal__language--img" src="assets/css-svgrepo-com.svg" alt="">
+            <span class="language__name">CSS</span>
+          </figure>
+          <figure class="modal__language">
+            <img  class="modal__language--img" src="./assets/linux-svgrepo-com.svg" alt=""><span class="language__name">Linux</span>
+          </figure>
+        </div>
+        <div class= "modal__languages">
+          <figure class="modal__language">
+            <img class="modal__language--img" src="assets/html-svgrepo-com.svg" alt="">
+            <span class="language__name">HTML</span>
+          </figure>
+          <figure class="modal__language">
+            <img class="modal__language--img" src="./assets/js-svgrepo-com.svg" alt="">
+            <span class="language__name">JS</span>
+          </figure>
+          <figure class="modal__language">
+            <img class="modal__language--img" src="assets/css-svgrepo-com.svg" alt="">
+            <span class="language__name">CSS</span>
+          </figure>
+          <figure class="modal__language">
+            <img  class="modal__language--img" src="./assets/linux-svgrepo-com.svg" alt=""><span class="language__name">Linux</span>
+          </figure>
+        </div>
+      </div>
+      <div class="modal__half modal__contact">
+        <h3 class="modal__title modal__contact">
+          Let's have a chat
+        </h3>  
+        <h4 class="modal__title modal__contact">
+          I am currently open to new opportunities.
+        </h4>  
+        <form id="contact__form" action="">
+          <div class="form__item">
+            <label class="form__item--label">Name</label>
+            <input class="input" name="user_name" type="text" required></input>
+          </div>
+           <div class="form__item">
+            <label class="form__item--label">Email</label>
+            <input class="input" name="user_name" type="text" required></input>
+          </div>
+           <div class="form__item">
+            <label class="form__item--label">Message</label>
+            <input class="input" name="user_name" type="text" required></input>
+          </div>
+          <button id="contact__submit" class="form__submit">
+            Send it my way
+          </button>
+        </form>
+        <div class="modal__overlay modal overlay--loading">
+          <i class="fas fa-spinner"></i>
+        </div> 
+        <div class="modal__overlay modal__overlay--success">
+          Thanks for the contact message. Looking forward to speaking to you soon.
+        </div>
+      </div>
+      <i class="fas fa-times modal__exit"></i>
+    </div>
   </section>
 
   <section id="projects">
@@ -226,38 +302,36 @@
   <footer>
     <div class="container">
       <div class="row footer__row">
-
-      </div>
-      <figure>
-        <img class="footer__logo--img" src="./assets/logo.svg" alt="">
-      </figure>
-      <div class="footer__social--list">
-        <a href="github" class="
-        footer__social--link
-        link__hover-effect
-        link__hover-effect--white
-      ">
+        <figure>
+          <img class="footer__logo--img" src="./assets/logo.svg" alt="">
+        </figure>
+          <div class="footer__social--list">
+           <a href="github" class="
+           footer__social--link
+           link__hover-effect
+           link__hover-effect--white
+          ">
           Github
-        </a>
-        <a href="LinkedIn" class="
-        footer__social--link
-        link__hover-effect
-        link__hover-effect--white
-      ">
+          </a>
+          <a href="LinkedIn" class="
+          footer__social--link
+          link__hover-effect
+          link__hover-effect--white
+        ">
           LinkedIn
-        </a>
-        <a href="email" class="
-        footer__social--link
-        link__hover-effect
-        link__hover-effect--white
-      ">
+          </a>
+          <a href="email" class="
+          footer__social--link
+          link__hover-effect
+          link__hover-effect--white
+        ">
           Contact
-        </a>
-        <a href="contact" class="
-        footer__social--link
-        link_hover-effect
-        link__hover-effect--white
-      ">
+          </a>
+          <a href="contact" class="
+          footer__social--link
+          link_hover-effect
+          link__hover-effect--white
+        ">
           Resume
         </a>
       </div>
