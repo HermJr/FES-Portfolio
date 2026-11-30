@@ -6,7 +6,6 @@
   <title>Herman Moothery</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
 </head>
 <body>
   <section id="landing-page">
@@ -132,13 +131,13 @@
           </div>
            <div class="form__item">
             <label class="form__item--label">Message</label>
-            <input class="input" name="user_name" type="text" required></input>
-          </div>
+            <textarea class="input" name="user_name" type="text" required></input>
+            </textarea>
           <button id="contact__submit" class="form__submit">
             Send it my way
           </button>
         </form>
-        <div class="modal__overlay modal overlay--loading">
+        <div class="modal__overlay modal__overlay--loading">
           <i class="fas fa-spinner"></i>
         </div> 
         <div class="modal__overlay modal__overlay--success">
@@ -339,6 +338,7 @@
       </div>
     </div>
   </footer>
-<body>
+  <script src="./script.js"></script>
+</body>
 
 </html>
