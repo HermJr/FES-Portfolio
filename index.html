@@ -6,11 +6,18 @@
   <title>Herman Moothery</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="./script.js"></script>
+  <script  type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script  type="text/javascript">
+    (function () {
+      emailjs.init("obN0_W8f95LOndzH3");
+    })();
+  </script>
 </head>
 <body>
   <section id="landing-page">
     <nav class="nav">
-      <img id="personal-logo" src="assets/logo.svg" alt="">
+      <img id="personal-logo" src="./assets/my-profile-svgrepo-com.svg" alt="">
         <ul class="nav__link--list">
           <li class="nav__link">
             <a href="#about" class=" 
@@ -26,13 +33,13 @@
             link__hover-effect--black
             ">Projects</a>
           </li>
-          <li class="nav__link">
+          <li class="nav__link" onclick="toggleModal()">
             <a href="#contact" class=" 
             nav__link--anchor
             link__hover-effect
             link__hover-effect--black
             ">Contact</a>
-          <li class="nav__link click">
+          <li class="nav__link click" onclick="toggleContrast()">
             <a href="#" class=" 
             nav__link--anchor
             link__hover-effect
@@ -49,7 +56,7 @@
           I'm a <b class="blue">Frontend Software Engineer</b> with a strong 
            passion for building web applications, and with great user experiences.
           <br>
-          Here is more <b class="blue">about me</b>.
+          Here is more <b class="blue" click onclick="toggleModal()">about me"</b> 
         </p>
         <div class="social__list">
           <a href="www.linkedin.com/in/herman-moothery-0113jan3" target="_blank" class="social__link click">
@@ -64,7 +71,7 @@
         </div>
       </div>  
     </header>
-    <button class="mail__btn click">
+    <button class="mail__btn click" onclick="toggleModal()">
       <i class="fas fa-envelope"></i>
     </button>
     <a href="#projects" class="scroll">
@@ -114,25 +121,25 @@
         </div>
       </div>
       <div class="modal__half modal__contact">
+        <i class="fas fa-times modal__exit click" onclick="toggleModal()"></i>
         <h3 class="modal__title modal__contact">
           Let's have a chat
         </h3>  
         <h4 class="modal__title modal__contact">
           I am currently open to new opportunities.
         </h4>  
-        <form id="contact__form" action="">
+        <form id="contact__form" onsubmit="contact (event)">
           <div class="form__item">
-            <label class="form__item--label">Name</label>
-            <input class="input" name="user_name" type="text" required></input>
+            <label class="form__item--label"></label>
+            <input class="input" name="user_name" type="text">Name</input>
           </div>
            <div class="form__item">
-            <label class="form__item--label">Email</label>
-            <input class="input" name="user_email" type="email" required></input>
+            <label class="form__item--label"></label>
+            <input class="input" name="user_email" type="email">Email</input>
           </div>
            <div class="form__item">
-            <label class="form__item--label">Message</label>
-            <textarea class="input" name="message" type="text" required></input>
-            </textarea>
+            <label class="form__item--label"></label>
+            <textarea class="input" name="message" type="text">Message:</textarea>
           <button id="contact__submit" class="form__submit">
             Send it my way
           </button>
@@ -144,8 +151,16 @@
           Thanks for the message! Looking forward to speaking to you soon.
         </div>
       </div>
-      <i class="fas fa-times modal__exit click"></i>
     </div>
+    <img src="./assets/assets/semi circle.svg" class="shape shape--0">
+    <img src="./assets/assets/circle.svg" class="shape shape--1">
+    <img src="./assets/assets/squiggly.svg" class="shape shape--2">
+    <img src="./assets/assets/circle.svg" class="shape shape--3">
+    <img src="./assets/assets/triangle.svg" class="shape shape--4">
+    <img src="./assets/assets/circle.svg" class="shape shape--5">
+    <img src="./assets/assets/squiggly.svg" class="shape shape--6">
+    <img src="./assets/assets/circle.svg" class="shape shape--7">
+    <img src="./assets/assets/semi circle.svg" class="shape shape--8">
   </section>
 
   <section id="projects">
@@ -302,7 +317,7 @@
     <div class="container">
       <div class="row footer__row">
         <figure>
-          <img class="footer__logo--img" src="./assets/logo.svg" alt="">
+          <img class="footer__logo--img" src="./assets/my-profile-svgrepo-com.svg" alt="">
         </figure>
           <div class="footer__social--list">
            <a href="github" class="
